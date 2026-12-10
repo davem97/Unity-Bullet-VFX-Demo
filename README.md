@@ -45,7 +45,7 @@ At real bullet speed, a close shot crosses the screen before a single frame is d
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/de22c5a8-db1e-4418-a43c-e8e087c4a3a6" />
 
-<img width="876" height="188" alt="image" src="https://github.com/user-attachments/assets/02cc2ffe-bc5a-44f3-8cc5-5317c09fdf0c" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/02cc2ffe-bc5a-44f3-8cc5-5317c09fdf0c" />
 
 The player moves and turns in `Update`, the camera follows in `LateUpdate`, and the tracer updates last of all thanks to its high execution order. That way the tracer always reads the camera and muzzle positions after both have finished moving, so it never lags a frame behind the gun.
 
