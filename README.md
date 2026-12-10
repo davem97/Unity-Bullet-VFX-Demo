@@ -28,7 +28,7 @@ The end result at a bare minimum appears like the following:
 
 <img width="800" alt="minScreenPixels setting" src="https://github.com/user-attachments/assets/fd824b7a-f774-4f9b-9924-963c7526858f" />
 
-<img width="800" alt="ResolveWidthMultiplier method" src="https://github.com/user-attachments/assets/c62a12c7-96d1-43b4-9437-4c2467b00d9e" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/505c35cc-de1c-45cf-b85c-45e45f5cb867" />
 
 A real-scale tracer hundreds of metres away is thinner than a single pixel, so it disappears before it lands. Each frame, the tracer works out how big one pixel is at its current distance and never gets thinner than that, so long shots stay visible all the way out.
 
