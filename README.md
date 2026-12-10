@@ -20,29 +20,41 @@ Bullet Tracers & Smoke Trails VFX solves these issues while preserving gameplay 
 - Controls: mouse to aim, left click to fire, Escape to free the cursor, Alt+F4 to quit
 
 ## How the Tracers Work
-### Visible at any distance
-<img width="886" height="77" alt="image" src="https://github.com/user-attachments/assets/fd824b7a-f774-4f9b-9924-963c7526858f" />
 
-<img width="658" height="338" alt="image" src="https://github.com/user-attachments/assets/c62a12c7-96d1-43b4-9437-4c2467b00d9e" />
+### Visible at any distance
+GIF: sky shot travelling all the way out
+
+<img width="886" height="77" alt="minScreenPixels setting" src="https://github.com/user-attachments/assets/fd824b7a-f774-4f9b-9924-963c7526858f" />
+
+<img width="658" height="338" alt="ResolveWidthMultiplier method" src="https://github.com/user-attachments/assets/c62a12c7-96d1-43b4-9437-4c2467b00d9e" />
 
 A real-scale tracer hundreds of metres away is thinner than a single pixel, so it disappears before it lands. Each frame, the tracer works out how big one pixel is at its current distance and never gets thinner than that, so long shots stay visible all the way out.
 
 ### Close shots vs long shots
-(GIF) (<img width="563" height="225" alt="image" src="https://github.com/user-attachments/assets/818ec774-2685-4333-8ead-7e8e44794793" />
-) 2–3 sentences.
+GIF: a few shots at a close wall, then a few into the distance
+
+<img width="563" height="225" alt="Close and long range speed logic" src="https://github.com/user-attachments/assets/818ec774-2685-4333-8ead-7e8e44794793" />
+
+At real bullet speed, a close shot crosses the screen before a single frame is drawn, so you never see it. Close shots cross in a fixed fraction of a second instead, while long shots switch to a slower speed so you can watch them travel.
 
 ### Stable while you move
-(GIF before/after) (<img width="661" height="173" alt="image" src="https://github.com/user-attachments/assets/628d15e6-a282-446a-81bd-dcd75b3a1512" />
-) 
-<img width="600" height="188" alt="image" src="https://github.com/user-attachments/assets/d9a7df18-5018-495f-b6f3-15c0141019b3" />
+GIF: strafing and jumping while firing at a close wall (before/after if you have both)
 
-2–3 sentences + your numbers.
+<img width="661" height="173" alt="Camera LateUpdate" src="https://github.com/user-attachments/assets/628d15e6-a282-446a-81bd-dcd75b3a1512" />
+
+<img width="600" height="188" alt="VisualTracer execution order" src="https://github.com/user-attachments/assets/d9a7df18-5018-495f-b6f3-15c0141019b3" />
+
+The player moves and turns in `Update`, the camera follows in `LateUpdate`, and the tracer updates last of all thanks to its high execution order. That way the tracer always reads the camera and muzzle positions after both have finished moving, so it never lags a frame behind the gun.
+
+SCREENSHOT: ResolveTailAnchor (signature and comment, body hidden)
+
+Close-range tracers used to swing back and forth when strafing, because the tail was placed by two rules that disagreed. Logging every frame showed the tilt rising to **7.1°** and snapping back. One consistent rule brought it down to about **1.8°**, changing smoothly.
 
 ### Built for rapid fire
-(<img width="664" height="192" alt="image" src="https://github.com/user-attachments/assets/9e1c5193-0e04-4130-b647-9fec886611de" />
-) 
+<img width="664" height="192" alt="Tracer pool setup" src="https://github.com/user-attachments/assets/9e1c5193-0e04-4130-b647-9fec886611de" />
 
-<img width="503" height="161" alt="image" src="https://github.com/user-attachments/assets/3426165f-edd2-4655-98df-ab27afc2b4f4" />
-2–3 sentences.
+<img width="503" height="161" alt="Firing a tracer from the pool" src="https://github.com/user-attachments/assets/3426165f-edd2-4655-98df-ab27afc2b4f4" />
 
-<img width="564" height="242" alt="image" src="https://github.com/user-attachments/assets/b723fabb-115f-4b43-81f5-330383c526e2" />
+<img width="564" height="242" alt="Tracer returning itself to the pool" src="https://github.com/user-attachments/assets/b723fabb-115f-4b43-81f5-330383c526e2" />
+
+Full-auto can fire ten or more tracers a second. Instead of creating and destroying a new object every shot, which causes stutters from garbage collection, tracers come from a pool and hand themselves back when they finish. Without a pool, they simply clean themselves up.
