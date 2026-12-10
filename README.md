@@ -49,7 +49,7 @@ At real bullet speed, a close shot crosses the screen before a single frame is d
 
 The player moves and turns in `Update`, the camera follows in `LateUpdate`, and the tracer updates last of all thanks to its high execution order. That way the tracer always reads the camera and muzzle positions after both have finished moving, so it never lags a frame behind the gun.
 
-<img width="652" height="198" alt="image" src="https://github.com/user-attachments/assets/985c25db-e8f2-4aae-9e6d-7ef21fcbe20c" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/c8963ea4-6e58-4715-a646-7994f24baa66" />
 
 Close-range tracers used to swing back and forth when strafing, because the tail was placed by two rules that disagreed. Logging every frame showed the tilt rising to **7.1°** and snapping back. One consistent rule brought it down to about **1.8°**, changing smoothly.
 
