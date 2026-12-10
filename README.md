@@ -1,6 +1,6 @@
 # Unity Bullet Tracers & Smoke Trails VFX Asset (Demo)
 
-#### [Unity Asset Store Link](https://assetstore.unity.com/packages/vfx/particles/bullet-tracers-smoke-trails-vfx-421028)
+#### To view the asset on the official Unity Asset Store Page: [Unity Asset Store Link](https://assetstore.unity.com/packages/vfx/particles/bullet-tracers-smoke-trails-vfx-421028)
 
 A basic bullet tracer system for Unity URP, built for first and third person shooters. This asset aims to provide free visual effects for different weapons that are not hard to implement and provide a solid end result.
 
