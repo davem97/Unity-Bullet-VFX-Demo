@@ -22,7 +22,7 @@ Bullet Tracers & Smoke Trails VFX solves these issues while preserving gameplay 
 ## How the Tracers Work
 
 ### Visible at any distance
-GIF: sky shot travelling all the way out
+<img width="800" height="498" alt="2026-12-1017-56-29-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/fecffe87-e1fd-48f6-b21e-4f0ff8e13719" />
 
 <img width="886" height="77" alt="minScreenPixels setting" src="https://github.com/user-attachments/assets/fd824b7a-f774-4f9b-9924-963c7526858f" />
 
