@@ -1,4 +1,4 @@
-# Unity Bullet Effects
+# Unity Bullet Tracers & Smoke Trails VFX Asset (Demo)
 
 A basic bullet tracer system for Unity URP, built for first and third person shooters. This asset aims to provide free visual effects for different weapons that are not hard to implement and provide a solid end result.
 
