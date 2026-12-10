@@ -23,11 +23,11 @@ Bullet Tracers & Smoke Trails VFX solves these issues while preserving gameplay 
 
 
 ### Visible at any distance
-<img width="800" height="498" alt="2026-12-1017-56-29-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/fecffe87-e1fd-48f6-b21e-4f0ff8e13719" />
+<img width="800" alt="2026-12-1017-56-29-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/fecffe87-e1fd-48f6-b21e-4f0ff8e13719" />
 
-<img width="886" height="77" alt="minScreenPixels setting" src="https://github.com/user-attachments/assets/fd824b7a-f774-4f9b-9924-963c7526858f" />
+<img width="800" alt="minScreenPixels setting" src="https://github.com/user-attachments/assets/fd824b7a-f774-4f9b-9924-963c7526858f" />
 
-<img width="658" height="338" alt="ResolveWidthMultiplier method" src="https://github.com/user-attachments/assets/c62a12c7-96d1-43b4-9437-4c2467b00d9e" />
+<img width="800" alt="ResolveWidthMultiplier method" src="https://github.com/user-attachments/assets/c62a12c7-96d1-43b4-9437-4c2467b00d9e" />
 
 A real-scale tracer hundreds of metres away is thinner than a single pixel, so it disappears before it lands. Each frame, the tracer works out how big one pixel is at its current distance and never gets thinner than that, so long shots stay visible all the way out.
 
