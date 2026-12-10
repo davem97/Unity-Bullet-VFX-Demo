@@ -33,7 +33,7 @@ The end result at a bare minimum appears like the following:
 A real-scale tracer hundreds of metres away is thinner than a single pixel, so it disappears before it lands. Each frame, the tracer works out how big one pixel is at its current distance and never gets thinner than that, so long shots stay visible all the way out.
 
 ### Close shots vs long shots
-Shots that fire at a close object behave slightly differently than tracers which have either a far end point or none. At point blank range the tracers will shrink in width:
+Shots that fire at a close object behave slightly differently than tracers which have either a far end point or none:
 <img width="800" height="495" alt="2026-12-1018-06-17-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/711d5794-09fd-4d29-b7a5-7c1a09a8e12f" />
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/6760c945-6f77-4d2e-9741-96dd08cb5016" />
