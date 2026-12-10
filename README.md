@@ -54,10 +54,6 @@ The player moves and turns in `Update`, the camera follows in `LateUpdate`, and 
 Close-range tracers used to swing back and forth when strafing, because the tail was placed by two rules that disagreed. Logging every frame showed the tilt rising to **7.1°** and snapping back. One consistent rule brought it down to about **1.8°**, changing smoothly.
 
 ### Built for rapid fire
-<img width="664" height="192" alt="Tracer pool setup" src="https://github.com/user-attachments/assets/9e1c5193-0e04-4130-b647-9fec886611de" />
-
-<img width="503" height="161" alt="Firing a tracer from the pool" src="https://github.com/user-attachments/assets/3426165f-edd2-4655-98df-ab27afc2b4f4" />
-
-<img width="564" height="242" alt="Tracer returning itself to the pool" src="https://github.com/user-attachments/assets/b723fabb-115f-4b43-81f5-330383c526e2" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/c42518bc-d713-4855-be4c-88628255c9c0" />
 
 Full-auto can fire ten or more tracers a second. Instead of creating and destroying a new object every shot, which causes stutters from garbage collection, tracers come from a pool and hand themselves back when they finish. Without a pool, they simply clean themselves up.
