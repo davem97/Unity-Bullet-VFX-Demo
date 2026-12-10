@@ -21,6 +21,7 @@ Bullet Tracers & Smoke Trails VFX solves these issues while preserving gameplay 
 
 ## How the Tracers Work
 
+
 ### Visible at any distance
 <img width="800" height="498" alt="2026-12-1017-56-29-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/fecffe87-e1fd-48f6-b21e-4f0ff8e13719" />
 
@@ -31,7 +32,7 @@ Bullet Tracers & Smoke Trails VFX solves these issues while preserving gameplay 
 A real-scale tracer hundreds of metres away is thinner than a single pixel, so it disappears before it lands. Each frame, the tracer works out how big one pixel is at its current distance and never gets thinner than that, so long shots stay visible all the way out.
 
 ### Close shots vs long shots
-GIF: a few shots at a close wall, then a few into the distance
+<img width="800" height="495" alt="2026-12-1018-06-17-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/711d5794-09fd-4d29-b7a5-7c1a09a8e12f" />
 
 <img width="563" height="225" alt="Close and long range speed logic" src="https://github.com/user-attachments/assets/818ec774-2685-4333-8ead-7e8e44794793" />
 
