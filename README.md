@@ -8,7 +8,9 @@ A basic bullet tracer system for Unity URP, built for first and third person sho
 
 ## About
 This asset was made to solve common issues that occur with bullet tracers, such as desync between shooting and player movement, where the tracers "lag" behind, and tracer spawns that don't follow the muzzle during weapon recoil.
+
 It also handles problems at different frame rates, where tracers can behave differently, such as not appearing on screen at close range because of how fast they travel, or losing their shape and colour, which can make a tracer seem to appear more than once in a single frame.
+
 Bullet Tracers & Smoke Trails VFX solves these issues while preserving gameplay and staying performance-friendly, and also includes muzzle smoke, muzzle sparks, muzzle flash and basic smoke trails, which can be used on any weapon type.
 
 ## Try the Demo
