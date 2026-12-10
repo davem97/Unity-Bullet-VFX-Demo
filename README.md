@@ -23,7 +23,7 @@ Bullet Tracers & Smoke Trails VFX solves these issues while preserving gameplay 
 
 
 ### Visible at any distance
-The code to achieve this involves the following:
+The end result at a bare minimum appears like the following:
 <img width="800" alt="2026-12-1017-56-29-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/fecffe87-e1fd-48f6-b21e-4f0ff8e13719" />
 
 <img width="800" alt="minScreenPixels setting" src="https://github.com/user-attachments/assets/fd824b7a-f774-4f9b-9924-963c7526858f" />
