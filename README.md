@@ -43,7 +43,7 @@ At real bullet speed, a close shot crosses the screen before a single frame is d
 ### Stable while you move
 <img width="800" height="497" alt="2026-12-1018-11-22-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/c4e309b7-5fca-4231-ab0b-21858410d451" />
 
-<img width="661" height="173" alt="Camera LateUpdate" src="https://github.com/user-attachments/assets/628d15e6-a282-446a-81bd-dcd75b3a1512" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/de22c5a8-db1e-4418-a43c-e8e087c4a3a6" />
 
 <img width="600" height="188" alt="VisualTracer execution order" src="https://github.com/user-attachments/assets/d9a7df18-5018-495f-b6f3-15c0141019b3" />
 
