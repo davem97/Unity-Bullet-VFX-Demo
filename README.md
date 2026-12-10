@@ -35,7 +35,8 @@ A real-scale tracer hundreds of metres away is thinner than a single pixel, so i
 ### Close shots vs long shots
 <img width="800" height="495" alt="2026-12-1018-06-17-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/711d5794-09fd-4d29-b7a5-7c1a09a8e12f" />
 
-<img width="563" height="225" alt="Close and long range speed logic" src="https://github.com/user-attachments/assets/818ec774-2685-4333-8ead-7e8e44794793" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/6760c945-6f77-4d2e-9741-96dd08cb5016" />
+
 
 At real bullet speed, a close shot crosses the screen before a single frame is drawn, so you never see it. Close shots cross in a fixed fraction of a second instead, while long shots switch to a slower speed so you can watch them travel.
 
