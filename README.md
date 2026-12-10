@@ -39,7 +39,7 @@ A real-scale tracer hundreds of metres away is thinner than a single pixel, so i
 At real bullet speed, a close shot crosses the screen before a single frame is drawn, so you never see it. Close shots cross in a fixed fraction of a second instead, while long shots switch to a slower speed so you can watch them travel.
 
 ### Stable while you move
-GIF: strafing and jumping while firing at a close wall (before/after if you have both)
+<img width="800" height="497" alt="2026-12-1018-11-22-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/c4e309b7-5fca-4231-ab0b-21858410d451" />
 
 <img width="661" height="173" alt="Camera LateUpdate" src="https://github.com/user-attachments/assets/628d15e6-a282-446a-81bd-dcd75b3a1512" />
 
