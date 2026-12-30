@@ -1,4 +1,4 @@
-# Unity Bullet Tracers & Smoke Trails VFX Asset (Demo)
+# Unity Bullet Tracers & Gunfire VFX Asset (Demo)
 
 #### To view the asset on the official Unity Asset Store Page: [Unity Asset Store Link](https://assetstore.unity.com/packages/vfx/particles/bullet-tracers-smoke-trails-vfx-421028)
 
