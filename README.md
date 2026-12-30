@@ -4,7 +4,7 @@
 
 A basic bullet tracer system for Unity URP, built for first and third person shooters. This asset aims to provide free visual effects for different weapons that are not hard to implement and provide a solid end result.
 
-<img width="1950" height="1300" alt="ebdacce1-3019-4f4e-93a9-fd0cc7e050ff" src="https://github.com/user-attachments/assets/77373119-21d3-4b5a-bc5d-4dcae6166f3e" />
+<img width="1950" height="1300" alt="Latest_VFX_Asset_Store_Image" src="https://github.com/user-attachments/assets/6c5200fe-5abb-43e0-9be8-f235108fdc88" />
 
 ## About
 This asset was made to solve common issues that occur with bullet tracers, such as desync between shooting and player movement, where the tracers "lag" behind, and tracer spawns that don't follow the muzzle during weapon recoil.
